@@ -1,0 +1,52 @@
+abstract class student {
+  attend();
+  behaviour(){}
+}
+class he extends student{
+  String name;
+  he(this.name);
+
+  @override
+  attend(){
+    print('''He is $name''');
+  }
+  @override
+  behaviour(){
+    print("He is bad");
+  }
+}
+
+class she implements student{
+  String name;
+  she(this.name);
+ @override
+attend(){
+   print('''She is $name''');
+ }
+@override
+behaviour(){
+print("She is Good");
+}
+
+}
+
+main (){
+  he toufik = he("Toufik");
+  toufik.attend();
+  she m = she("M");
+  m.attend();
+
+  //Polymorphism
+
+  he hassan = he("Hassan");
+  student j = she("J");
+
+  hassan.attend();
+  j.attend();
+
+  print(hassan is she?);
+  print(j is he?);
+  print(toufik is he?);
+  print(m is she?);
+
+}
